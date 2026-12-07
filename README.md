@@ -58,22 +58,18 @@ Every page has a **Year slicer**, a **Back** button and quick-switch buttons (Te
 ### 1. Team Overview
 KPIs, win % by season, Player of the Match awards, best venues, and wins vs losses against every opponent.
 
-![Team overview](screenshots/03_team_overview_csk.png)
 
 ### 2. Batting Analysis
 Run rate by season, run rate by phase (powerplay / middle / death), top 10 run-scorers, sixes per match, and how the team's batters get dismissed.
 
-![Batting](screenshots/06_batting_rcb.png)
 
 ### 3. Bowling Analysis
 Economy by season, economy by phase, top 10 wicket-takers, wickets per season, dot-ball %, extras per match, and wicket types.
 
-![Bowling](screenshots/09_bowling_kkr.png)
 
 ### 4. Key Insights
 A one-page summary of the main story of each team.
 
-![Key insights](screenshots/10_key_insights.png)
 
 ## 📐 Metric definitions
 
