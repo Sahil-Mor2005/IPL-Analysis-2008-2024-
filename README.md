@@ -4,7 +4,11 @@
 
 ![Cover](screenshots/01_cover.png)
 
-🎥 **Demo video (50 sec):** [demo/IPL_Dashboard_Demo.mp4](demo/IPL_Dashboard_Demo.mp4)
+## 🎥 Project Demo
+
+Watch the dashboard walkthrough: [**View the IPL Power BI Demo (MP4)**](demo/IPL_Dashboard_Demo.mp4)
+
+> The demo video is stored in the `demo/` folder. Upload the walkthrough recording there with the filename `IPL_Dashboard_Demo.mp4`.
 
 ---
 
@@ -128,7 +132,5 @@ IPL-Analysis-PowerBI/
 
 - LinkedIn: [linkedin.com/in/sahil-mor](https://www.linkedin.com/in/sahil-mor)
 - GitHub: [github.com/Sahil-Mor2005](https://github.com/Sahil-Mor2005)
-
-⭐ If you found this useful, a star on the repo would be great. Feedback is welcome.
 
 ⭐ If you found this useful, a star on the repo would be great. Feedback is welcome.
