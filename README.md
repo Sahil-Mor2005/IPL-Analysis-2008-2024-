@@ -6,7 +6,11 @@
 
 ## 🎥 Project Demo
 
-Watch the dashboard walkthrough: [**View the IPL Power BI Demo (MP4)**]
+Watch the dashboard walkthrough: 
+
+https://github.com/user-attachments/assets/9ffd3c0b-091a-43a2-98ee-087d264359d2
+
+
 
 > The demo video is stored in the `demo/` folder. Upload the walkthrough recording there with the filename `IPL_Dashboard_Demo.mp4`.
 
