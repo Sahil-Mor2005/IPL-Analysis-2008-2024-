@@ -2,11 +2,11 @@
 
 > An interactive Power BI report built on every ball of every IPL match from 2008 to 2024. Pick a team, then explore its overview, batting, bowling and key insights.
 
-![Cover](screenshots/01_cover.png)
+
 
 ## 🎥 Project Demo
 
-Watch the dashboard walkthrough: [**View the IPL Power BI Demo (MP4)**](demo/IPL_Dashboard_Demo.mp4)
+Watch the dashboard walkthrough: [**View the IPL Power BI Demo (MP4)**]
 
 > The demo video is stored in the `demo/` folder. Upload the walkthrough recording there with the filename `IPL_Dashboard_Demo.mp4`.
 
